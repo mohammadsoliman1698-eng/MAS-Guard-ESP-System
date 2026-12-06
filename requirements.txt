@@ -1,5 +1,9 @@
 streamlit
-streamlit-autorefresh
 pandas
-reportlab
+numpy
 plotly
+pymodbus[serial]
+pyserial
+requests
+reportlab
+streamlit-autorefresh
